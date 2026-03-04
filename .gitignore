@@ -1,0 +1,11 @@
+# Outputs and binaries
+*.pdf
+*.docx
+*.pages
+
+# Immutable application archive (often contains JDs, PDFs)
+02_company_applications/
+
+# OS noise
+.DS_Store
+Thumbs.db
